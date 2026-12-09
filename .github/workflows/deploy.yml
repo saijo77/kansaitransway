@@ -11,13 +11,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Deploy to Server via SSH
-        uses: appleboy/ssh-action@v1.0.3
+        uses: appleboy/ssh-action@v1.2.0
         with:
-          host: ${{ secrets.HOST }}
-          username: ${{ secrets.USERNAME }}
+          host: 162.43.36.206
+          username: root
           port: 10022
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           script: |
-            cd /home/kir239566/public_html/wp-content/themes/kansaitransway
+            set -e
+            cd /home/saijo/web/kansaitransway.sjtr.jp/public_html/wp-content/themes/kansaitransway
             git fetch origin main
+            git checkout -B main origin/main
             git reset --hard origin/main
