@@ -180,15 +180,15 @@
         <div class="slider-loop">
           <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_01.png" alt="" /></div>
           <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_02.png" alt="" /></div>
-          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_03.png" alt="" /></div>
-          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_04.png" alt="" /></div>
-          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_05.png" alt="" /></div>
-          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_06.png" alt="" /></div>
-          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_07.png" alt="" /></div>
-          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_08.png" alt="" /></div>
-          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_09.png" alt="" /></div>
-          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_10.png" alt="" /></div>
-          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_11.png" alt="" /></div>
+          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_03.webp" alt="" /></div>
+          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_04.webp" alt="" /></div>
+          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_05.webp" alt="" /></div>
+          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_06.webp" alt="" /></div>
+          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_07.webp" alt="" /></div>
+          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_08.webp" alt="" /></div>
+          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_09.webp" alt="" /></div>
+          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_10.webp" alt="" /></div>
+          <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_11.webp" alt="" /></div>
           <div><img src="<?php echo get_template_directory_uri() ?>/img/archive/logistic_img09_12.png" alt="" /></div>
         </div>
       </div>
@@ -363,7 +363,7 @@
           </p>
         </div>
         <div class="p-logistic-item11__box fade-item">
-          <img class="p-logistic-item11__img02" src="<?php echo get_template_directory_uri(); ?>/img/archive/logistic_img29.jpg" alt="">
+          <img class="p-logistic-item11__img02" src="<?php echo get_template_directory_uri(); ?>/img/archive/logistic_img29.webp" alt="">
           <h3 class="p-logistic-item11__title02">ピッキング</h3>
           <p class="p-logistic-item11__text02">
             商品に傷や欠陥がないか確認のうえ種類ごとや決められた数ごとに分類し、正確・確実に行います。

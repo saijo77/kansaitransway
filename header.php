@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta property="og:title" content="<?php echo wp_get_document_title(); ?>">
     <meta property="og:description" content="<?php bloginfo('description'); ?>">
-    <meta property="og:image" content="<?php echo get_theme_file_uri('img/top/ogp.png'); ?>">
+    <meta property="og:image" content="<?php echo get_theme_file_uri('img/top/ogp.jpg'); ?>">
     <meta property="og:url" content="<?php echo esc_url(home_url($_SERVER['REQUEST_URI'])); ?>">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="<?php bloginfo('name'); ?>">
@@ -23,7 +23,7 @@
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
     <link href="<?php echo get_stylesheet_directory_uri() ?>/css/modaal.min.css" rel="stylesheet">
-    <link href="<?php echo get_stylesheet_directory_uri() ?>/css/style.css" rel="stylesheet">
+    <link href="<?php echo get_stylesheet_directory_uri() ?>/css/style.css?v=<?php echo filemtime(get_stylesheet_directory() . '/css/style.css'); ?>" rel="stylesheet">
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>

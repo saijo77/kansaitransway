@@ -3684,6 +3684,7 @@ span.progress {
 }
 .p-news-single__content {
   width: 100%;
+  max-width: 65rem;
   margin-top: 1.625rem;
   color: #000000;
   font-size: 1rem;
@@ -3694,8 +3695,76 @@ span.progress {
 }
 @media screen and (max-width: 767px) {
   .p-news-single__content {
+    max-width: none;
     padding-left: 0rem;
   }
+}
+.p-news-single__content > *:first-child {
+  margin-top: 0;
+}
+.p-news-single__content > *:last-child {
+  margin-bottom: 0;
+}
+.p-news-single__content h2 {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  margin: 2.5rem 0 1.25rem;
+}
+@media screen and (max-width: 767px) {
+  .p-news-single__content h2 {
+    font-size: 1.25rem;
+    margin: 2rem 0 1rem;
+  }
+}
+.p-news-single__content h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 2rem 0 1rem;
+}
+@media screen and (max-width: 767px) {
+  .p-news-single__content h3 {
+    font-size: 1.0625rem;
+    margin: 1.75rem 0 0.875rem;
+  }
+}
+.p-news-single__content h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 1.75rem 0 0.75rem;
+}
+.p-news-single__content p {
+  margin-bottom: 1.5rem;
+}
+.p-news-single__content ul,
+.p-news-single__content ol {
+  margin-bottom: 1.5rem;
+  padding-left: 1.5em;
+}
+.p-news-single__content li {
+  margin-bottom: 0.5rem;
+}
+.p-news-single__content li:last-child {
+  margin-bottom: 0;
+}
+.p-news-single__content a {
+  color: #005CAB;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.p-news-single__content a:hover {
+  opacity: 0.7;
+}
+.p-news-single__content img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+.p-news-single__content figure {
+  margin: 1.5rem 0;
 }
 .p-news-single__button {
   position: relative;
@@ -7139,7 +7208,7 @@ span.progress {
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
-  background-image: url(../img/archive/consulting_bg.png);
+  background-image: url(../img/archive/consulting_bg.webp);
 }
 .p-consulting-item02__inner {
   width: 100%;

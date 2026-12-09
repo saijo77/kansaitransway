@@ -12,7 +12,7 @@ $theme_uri = get_template_directory_uri();
   <section class="p-thoughts-hero">
     <div class="p-thoughts-hero__media">
       <img
-        src="<?php echo esc_url($theme_uri); ?>/img/top/img_top.png"
+        src="<?php echo esc_url($theme_uri); ?>/img/top/img_top.webp"
         alt="関西トランスウェイ"
         loading="eager"
         decoding="async"
@@ -95,7 +95,7 @@ $theme_uri = get_template_directory_uri();
   <!-- Photo break -->
   <section class="p-thoughts-photo p-thoughts-photo--wide">
     <img
-      src="<?php echo esc_url($theme_uri); ?>/img/archive/our-thoughts02.png"
+      src="<?php echo esc_url($theme_uri); ?>/img/archive/our-thoughts02.webp"
       alt="関西トランスウェイの社員と配送車両"
       loading="lazy"
       decoding="async"
@@ -161,7 +161,7 @@ $theme_uri = get_template_directory_uri();
   <!-- Photo break -->
   <section class="p-thoughts-photo">
     <img
-      src="<?php echo esc_url($theme_uri); ?>/img/top/img_company01.jpg"
+      src="<?php echo esc_url($theme_uri); ?>/img/top/img_company01.webp"
       alt="会社の風景"
       loading="lazy"
       decoding="async"

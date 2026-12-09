@@ -56,7 +56,7 @@
         <div class="p-front-about" id="01">
             <div class="p-front-about__inner">
                 <div class="p-front-about__img will-fadeIn">
-                    <img src="<?php echo get_template_directory_uri(); ?>/img/top/img_top.png" alt="">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/top/img_top.webp" alt="">
                 </div>
                 <div class="p-front-about__box will-fadeIn">
                     <h2 class="p-front-about__title">
@@ -262,7 +262,7 @@
                 <h2 class="p-front-company__title will-zoomIn">Company<span>/　会社概要</span></h2>
                 <div class="p-front-company__wrapper">
                     <div class="p-front-company__leftBox will-fadeIn">
-                        <img class="p-front-company__img" src="<?php echo get_template_directory_uri(); ?>/img/top/img_company01.jpg" alt="">
+                        <img class="p-front-company__img" src="<?php echo get_template_directory_uri(); ?>/img/top/img_company01.webp" alt="">
                     </div>
                     <div class="p-front-company__rightBox will-fadeIn">
                         <dl class="p-front-company__table">
@@ -301,8 +301,13 @@
                 </a>
             </div>
             <div class="p-front-banner__anniversary will-fadeIn">
-                <a href="https://kansaitransway.co.jp/30th">
-                    <img src="<?php echo get_template_directory_uri(); ?>/img/top/2505-30.png" alt="関西トランスウェイ30周年">
+                <a class="p-front-banner__link" href="https://kansaitransway.co.jp/30th">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/top/2505-30.jpg" alt="関西トランスウェイ30周年">
+                </a>
+            </div>
+            <div class="p-front-banner__anniversary will-fadeIn">
+                <a class="p-front-banner__link" href="https://youtu.be/YHqbH9WALwE" target="_blank" rel="noopener noreferrer">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/top/kansai-day-banner.jpg" alt="関西トランスウェイデー">
                 </a>
             </div>
         </div>
