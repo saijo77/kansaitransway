@@ -6,7 +6,7 @@
       <div class="c-breadcrumb">
         <ul class="c-breadcrumb__lists">
           <li><a href="<?php echo esc_url(home_url('/')); ?>">HOME</a></li>
-          <li>ページが見つかりませんでした</li>
+          <li>ページが見つかりませんでした。</li>
         </ul>
       </div>
     </div>

@@ -6,7 +6,7 @@
       <div class="c-breadcrumb">
         <?php get_template_part('template/breadcrumb-service'); ?>
       </div>
-      <img class="c-archive__img" src="<?php echo get_template_directory_uri(); ?>/img/archive/bonded_img.png" alt="">
+      <img class="c-archive__img" src="<?php echo get_template_directory_uri(); ?>/img/archive/bonded_img.webp" alt="">
     </div>
   </div>
 

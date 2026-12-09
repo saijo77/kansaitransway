@@ -8,7 +8,7 @@
         <li>お知らせ一覧</li>
       </ul>
     </div>
-    <img class="c-archive__img" src="<?php echo get_template_directory_uri(); ?>/img/archive/news_img.png" alt="">
+    <img class="c-archive__img" src="<?php echo get_template_directory_uri(); ?>/img/archive/news_img.webp" alt="">
   </div>
 </div>
 <div class="p-news">

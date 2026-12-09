@@ -6,7 +6,7 @@
       <div class="c-breadcrumb">
         <?php get_template_part('template/breadcrumb-logistics'); ?>
       </div>
-      <img class="c-archive__img" src="<?php echo get_template_directory_uri(); ?>/img/archive/LogisticsCenter01_top.png" alt="">
+      <img class="c-archive__img" src="<?php echo get_template_directory_uri(); ?>/img/archive/LogisticsCenter01_top.webp" alt="">
     </div>
   </div>
 

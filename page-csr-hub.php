@@ -29,7 +29,7 @@ $csr_cards = array(
   ),
   array(
     'url'   => home_url('/topics/izumi-technofc/'),
-    'image' => $theme_uri . '/img/archive/csr_izumitech_01.jpg',
+    'image' => $theme_uri . '/img/archive/csr_izumitech_01.webp',
     'alt'   => '和泉テクノFC 公式スポンサー',
     'title' => '女子サッカーチーム「和泉テクノFC」支援',
     'desc'  => 'なでしこリーグ参入を目指す女性アスリートの挑戦を継続的に環境面からバックアップ。スポーツを通じたダイバーシティ（多様性）の推進と、SDGsの達成に向けたボランティア活動をクラブと一体で展開します。',
